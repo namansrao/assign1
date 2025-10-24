@@ -1,0 +1,28 @@
+#include <bits/stdc++.h> 
+using namespace std; 
+ 
+int main() 
+{ 
+    int a, b; 
+    cout << "Enter the row elements: "; 
+    cin >> a; 
+    cout << "Enter the column elements: "; 
+    cin >> b; 
+    int arr[a][b]; 
+    for (int i = 0; i < a; i++) 
+    { 
+        for (int j = 0; j < b; j++) 
+        { 
+            cin >> arr[i][j]; 
+        } 
+    } 
+ 
+    for (int i = 0; i < b; i++) 
+    { 
+        for (int j = 0; j < a; j++) 
+        { 
+            cout << arr[j][i] << " "; 
+        } 
+        cout << endl; 
+    } 
+} 
